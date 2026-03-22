@@ -1,0 +1,39 @@
+# 🔐 Environment variables (VERY IMPORTANT)
+.env
+.env.*
+
+# 📦 Node modules
+node_modules/
+
+# 📝 Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 🧪 Coverage reports
+coverage/
+
+# 🏗️ Build / dist
+dist/
+build/
+
+# 🧹 OS files
+.DS_Store
+Thumbs.db
+
+# 🧠 IDE / Editor
+.vscode/
+.idea/
+
+# 🔄 Nodemon
+nodemon.json
+
+# 📂 Temporary files
+tmp/
+temp/
+
+# 🗂️ Misc
+*.swp
+*.swo
